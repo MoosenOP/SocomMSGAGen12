@@ -2,3 +2,6 @@ bin/
 obj/
 references/
 *.zip
+release_stage/
+reports/
+__pycache__/

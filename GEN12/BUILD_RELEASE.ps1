@@ -8,6 +8,7 @@ if (!(Get-Command dotnet -ErrorAction SilentlyContinue)) { throw 'Install .NET 1
 $refs = Join-Path $root 'references'
 New-Item -ItemType Directory -Force -Path $refs | Out-Null
 $deps = @{
+    '0Harmony.dll'               = (Join-Path $runtime '0Harmony.dll')
     'SPTarkov.Common.dll'        = (Join-Path $runtime 'SPTarkov.Common.dll')
     'SPTarkov.DI.dll'            = (Join-Path $runtime 'SPTarkov.DI.dll')
     'SPTarkov.Reflection.dll'    = (Join-Path $runtime 'SPTarkov.Reflection.dll')
@@ -22,6 +23,10 @@ foreach($name in $deps.Keys) {
     Copy-Item -LiteralPath $path -Destination (Join-Path $refs $name) -Force
     Write-Host "Reference $name <- $path"
 }
+# Execute the exact production response transformer against independent expected JSON before packaging.
+$testProject = Join-Path $root 'tests/PlayerResponseTests/PlayerResponseTests.csproj'
+& dotnet run --project $testProject -c Release -- (Join-Path $root 'tests/player_response_fixture.json') (Join-Path $root 'tests/player_response_expected.json')
+if ($LASTEXITCODE -ne 0) { throw 'Revision D1 response tests failed; do not install.' }
 $project = Join-Path $root 'source/SocomMSGAGen12.csproj'
 & dotnet build $project -c Release -v minimal
 if ($LASTEXITCODE -ne 0) { throw "dotnet build failed ($LASTEXITCODE); do not install." }
@@ -32,6 +37,8 @@ if (Test-Path $stage) { Remove-Item -LiteralPath $stage -Recurse -Force }
 $mod = Join-Path $stage 'SPT_Runtime/user/mods/SocomMSGAGen12'
 $null = New-Item -ItemType Directory -Force -Path $mod
 $null = New-Item -ItemType Directory -Force -Path (Join-Path $mod 'bundles')
+$null = New-Item -ItemType Directory -Force -Path (Join-Path $mod 'config')
+Copy-Item -LiteralPath (Join-Path $root 'source/Resources/config/Gen12PlayerCompatibility.json') -Destination (Join-Path $mod 'config/Gen12PlayerCompatibility.json')
 $null = New-Item -ItemType Directory -Force -Path (Join-Path $mod 'db/CustomItems')
 $null = New-Item -ItemType Directory -Force -Path (Join-Path $mod 'db/TraderSOCOM')
 Copy-Item -LiteralPath $dll -Destination (Join-Path $mod 'SocomMSGAGen12.dll')
@@ -41,7 +48,7 @@ Copy-Item -LiteralPath (Join-Path $root 'source/Resources/db/CustomItems/gen12_s
 Copy-Item -LiteralPath (Join-Path $root 'source/Resources/db/TraderSOCOM/additional_offers.json') -Destination (Join-Path $mod 'db/TraderSOCOM/additional_offers.json')
 Copy-Item -LiteralPath (Join-Path $root 'README.md') -Destination (Join-Path $mod 'README.md')
 Copy-Item -LiteralPath (Join-Path $root 'CHANGELOG.md') -Destination (Join-Path $mod 'CHANGELOG.md')
-$archive = Join-Path $root 'SocomMSGAGen12_v1.1.0_SPT416.zip'
+$archive = Join-Path $root 'SocomMSGAGen12_v1.1.1_RevisionD1_SPT416.zip'
 if (Test-Path $archive) { Remove-Item -LiteralPath $archive -Force }
 # Write forward-slash ZIP paths so Windows and Unix extractors agree on folder layout.
 Add-Type -AssemblyName System.IO.Compression
@@ -57,4 +64,4 @@ try {
     $zip.Dispose()
 }
 Write-Host "BUILT: $archive"
-Write-Host 'v1.1.0 compiled and packaged; verify the versioned build before publishing to GitHub/Forge.'
+Write-Host 'v1.1.1 Revision D1 compiled and packaged; verify the versioned build before publishing to GitHub/Forge.'

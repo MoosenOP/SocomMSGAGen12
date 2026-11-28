@@ -14,12 +14,12 @@ public record ModMetadata : IModMetadata
     public string Name { get; init; } = "SOCOM x MSGA GEN-12 Expansion";
     public string Author { get; init; } = "SOCOM Expansion Project";
     public List<string> Contributors { get; init; } = [];
-    public Version Version { get; init; } = new("1.1.0");
+    public Version Version { get; init; } = new("1.1.1");
     public Range SptVersion { get; init; } = new("~4.1.6");
     public Dictionary<string, Range> ModDependencies { get; init; } = new()
     {
         ["com.socom.expansion.core"] = new("~0.1.0"),
-        ["com.vinihns.makeshotgunsgreatagain"] = new("~1.20.0"),
+        ["com.vinihns.makeshotgunsgreatagain"] = new("~1.21.0"),
         ["com.wtt.commonlib"] = new("~3.0.6")
     };
     public bool HasPrepatcher { get; init; } = false;

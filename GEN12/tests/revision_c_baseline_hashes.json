@@ -1,0 +1,10 @@
+{
+  "source/Resources/db/CustomItems/gen12_socom_clones.json": "f91ee1dbbfc59ccfcc75dd20edf327d9792906e0de8e6d266f46af9c1a1f0214",
+  "source/Resources/db/TraderSOCOM/additional_offers.json": "3bafbb6cca2ed97589e719a1e264b5c57f83ac8a686386ac749feb2e65e4e1a6",
+  "assets/bundles.json": "82aa3943c7ed03ea45eeaddeb1309504e49f823d1f84442fe381b5411fd68b32",
+  "assets/bundles/gen12_sbs7.bundle": "f8a42df972dae2690b7d0bf474a4331cdad34bf8321662923fcc9c909b237ccc",
+  "assets/bundles/gen12_sbs7_black.bundle": "61d64afae518afc377707635ddcd9adad8c8d562087cbe7cb154945e33188d46",
+  "source/Gen12StandardCompatibility.cs": "9aec9f3e7d844704d35f12233ec97aee91afb63fdb09addbec4e1f28a2b3c252",
+  "source/Gen12ChevronFilterCompatibility.cs": "54eb5b7c463040c66f4ac674db66adecfe3a9ae70055da06e11af822b2edecff",
+  "source/Mod.cs": "0262250c43d439309a8a33bb4cd790d3e30509681c5717e43442f37175fbc262"
+}

@@ -5,10 +5,11 @@
     <Nullable>enable</Nullable>
     <OutputType>Library</OutputType>
     <AssemblyName>SocomMSGAGen12</AssemblyName>
-    <Version>1.1.0</Version>
+    <Version>1.1.1</Version>
     <EnableDefaultContentItems>false</EnableDefaultContentItems>
   </PropertyGroup>
   <ItemGroup>
+    <Reference Include="0Harmony"><HintPath>../references/0Harmony.dll</HintPath><Private>false</Private></Reference>
     <Reference Include="SPTarkov.Common"><HintPath>../references/SPTarkov.Common.dll</HintPath></Reference>
     <Reference Include="SPTarkov.DI"><HintPath>../references/SPTarkov.DI.dll</HintPath></Reference>
     <Reference Include="SPTarkov.Reflection"><HintPath>../references/SPTarkov.Reflection.dll</HintPath></Reference>

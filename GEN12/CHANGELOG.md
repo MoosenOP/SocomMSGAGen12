@@ -1,15 +1,23 @@
 # Changelog
 
+## v1.1.1 — MSGA 1.21 compatibility and customization
+
+- Updated dependency compatibility to MSGA 1.21.x.
+- Expanded the in-game item set to 28 custom definitions and 26 SOCOM LL3 offers, preserving existing item IDs.
+- Retired the obsolete custom 7.25-inch barrel asset; its existing ID now references the MSGA 178mm asset. Added the SOCOM 114mm counterpart.
+- Added six SOCOM 4-inch and 6-inch handguard variants in Black, FDE and JW4 Grey; added the two Chevron variants and standardized SBS/Chevron names to 6.5 inches.
+- Updated SOCOM donor-relative virtual item balance and 12-/17-round magazine labels and capacities.
+- Adopted donor-style localization with SOCOM appended to full names and purple SOCOM inventory backgrounds.
+- Expanded standard/SOCOM receiver, magazine and attachment compatibility.
+- Corrected the 4-inch bottom mount and inherited live Chevron filters across 16 short handguards while retaining existing rail filters.
+- Added configurable, fail-safe client-facing conflict relaxation for selected GEN-12 pairings involving SOCOM items; preserved authoritative server conflicts and upstream files.
+- Added standalone response regression tests, a runtime audit and independent loopback HTTP verification.
+
+**Validation:** Revision C passed in-game testing. Revision D1 compiled, loaded, passed the runtime and HTTP checks (30 lists unchanged; 27 entries removed), and passed the in-game weapon builder test. Saved-preset persistence, client-side AI isolation and Fika synchronization remain unconfirmed separately.
+
 ## v1.1.0 — GEN-12 expansion and balance
 
-- Added the 7.25-inch PDW barrel with its own 3D bundle and a working inventory preview, retaining the established barrel item ID.
-- Added the 7-inch SBS7 M-LOK handguard in **standard** and **SOCOM-enhanced** variants, with a shared front-sight/tactical-device slot.
-- Added the GEN-12-compatible **Genesis-12 Suppressor**.
-- Updated all three SOCOM TTI Dracarys KeyMod-style handguards (JW4 Grey, Black, FDE) to **-14% recoil** (previously -6%).
-- Updated the SOCOM SBS7 handguard to **-9% recoil** and **+19 ergonomics** (previously -6% and +14).
-- Kept the standard SBS7 at **-1% recoil** and **+4 ergonomics**.
-- Preserved established item IDs, compatibility filters, prices, and SOCOM LL3 trader availability.
-- Cleaned English item descriptions and removed experimental phrasing from the PDW barrel's Portuguese and Russian descriptions.
-- Removed historical test files and organized the distribution into the DLL, two Unity bundles, item definitions, trader offers, and documentation.
-
-**Validation:** The GEN-12 attachments, barrel preview, and final balance changes passed in-game testing on the prior release-preparation build. The v1.1.0 DLL and distribution contents were structurally verified against the matching v1.1.0 source.
+- Added the custom PDW barrel and standard/SOCOM SBS7 handguard variants.
+- Added the Genesis-12 Suppressor and revised virtual item balance.
+- Preserved established IDs and SOCOM LL3 trader availability.
+- Cleaned localization and release packaging.

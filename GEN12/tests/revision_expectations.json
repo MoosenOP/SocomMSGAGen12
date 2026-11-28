@@ -1,0 +1,232 @@
+{
+  "originalIds": [
+    "a1568593681c8f8b8ea61d2a",
+    "69a3fcb7d52cb670bd1a9d80",
+    "ecb2420b6aef87a42c2407b6",
+    "bc8c344e8db10854c135ad32",
+    "6dae3ad9a9830c64a232db73",
+    "1bfe0554c7f480ed95016e8d",
+    "bb7adcd5a60801219d5b8f8d",
+    "daf70de9cf9cf900b3a4d2de",
+    "8afbcab186d9ca43b539c927",
+    "a0a326559def9021291f4885",
+    "02448fdc92bfa64185d93054",
+    "8851489678b78ad575a33564",
+    "b0a3beb8efa526e440bcfeee",
+    "44636d326e4368099a6fc24c",
+    "c6de977280d041e5844209c1",
+    "6a18f1e04e75b912c237aa25",
+    "6a18f1e04e75b912c237aa27",
+    "6a18f1e04e75b912c237aa2c",
+    "6a18f1e04e75b912c237aa31",
+    "c68b5bd980784d108b6e1fae",
+    "9ceef09b3f1c4faa8b410214"
+  ],
+  "newId": "690411b8cfd2f75fd4ffb662",
+  "repurposedId": "6a18f1e04e75b912c237aa25",
+  "expectedCalls": 41,
+  "existingOfferIds": [
+    "a1568593681c8f8b8ea61d2a",
+    "69a3fcb7d52cb670bd1a9d80",
+    "ecb2420b6aef87a42c2407b6",
+    "bc8c344e8db10854c135ad32",
+    "6dae3ad9a9830c64a232db73",
+    "1bfe0554c7f480ed95016e8d",
+    "bb7adcd5a60801219d5b8f8d",
+    "daf70de9cf9cf900b3a4d2de",
+    "8afbcab186d9ca43b539c927",
+    "a0a326559def9021291f4885",
+    "02448fdc92bfa64185d93054",
+    "8851489678b78ad575a33564",
+    "b0a3beb8efa526e440bcfeee",
+    "44636d326e4368099a6fc24c",
+    "c6de977280d041e5844209c1",
+    "6a18f1e04e75b912c237aa25",
+    "6a18f1e04e75b912c237aa27",
+    "6a18f1e04e75b912c237aa31",
+    "c68b5bd980784d108b6e1fae"
+  ],
+  "donorBarrelPrefab": {
+    "6a18f1e04e75b912c237aa25": {
+      "path": "barrel_dracarys_gen12_178mm_12g.bundle",
+      "rcid": ""
+    },
+    "690411b8cfd2f75fd4ffb662": {
+      "path": "barrel_dracarys_gen12_114mm_12g.bundle",
+      "rcid": ""
+    }
+  },
+  "priorConflicts": {
+    "a1568593681c8f8b8ea61d2a": null,
+    "69a3fcb7d52cb670bd1a9d80": null,
+    "ecb2420b6aef87a42c2407b6": null,
+    "bc8c344e8db10854c135ad32": [],
+    "6dae3ad9a9830c64a232db73": [],
+    "1bfe0554c7f480ed95016e8d": [],
+    "bb7adcd5a60801219d5b8f8d": [],
+    "daf70de9cf9cf900b3a4d2de": [],
+    "8afbcab186d9ca43b539c927": [],
+    "a0a326559def9021291f4885": [],
+    "02448fdc92bfa64185d93054": [],
+    "8851489678b78ad575a33564": [],
+    "b0a3beb8efa526e440bcfeee": [],
+    "44636d326e4368099a6fc24c": [],
+    "c6de977280d041e5844209c1": null,
+    "6a18f1e04e75b912c237aa27": [
+      "880271055d4dc2c3c0f0f34b"
+    ],
+    "6a18f1e04e75b912c237aa2c": [
+      "880271055d4dc2c3c0f0f34b"
+    ],
+    "6a18f1e04e75b912c237aa31": null,
+    "c68b5bd980784d108b6e1fae": [
+      "880271055d4dc2c3c0f0f34b"
+    ],
+    "9ceef09b3f1c4faa8b410214": [
+      "880271055d4dc2c3c0f0f34b"
+    ]
+  },
+  "barrelIds": [
+    "59826745f24ffdc4e68ce11f",
+    "f6c450b3547026ceda23d7d4",
+    "92d8f9f79de51f76d21969af",
+    "880271055d4dc2c3c0f0f34b",
+    "a0a326559def9021291f4885",
+    "02448fdc92bfa64185d93054",
+    "6a18f1e04e75b912c237aa25",
+    "690411b8cfd2f75fd4ffb662"
+  ],
+  "receiverIds": [
+    "f00ba3722e268faae8e382a8",
+    "8194711ae34a9cd37c4a3033",
+    "85577e55463212a89ca5864c",
+    "bc8c344e8db10854c135ad32",
+    "6dae3ad9a9830c64a232db73",
+    "1bfe0554c7f480ed95016e8d"
+  ],
+  "shortHandguardIds": [
+    "ff62ae5eb214827af6380e4a",
+    "727231e3935e5e987ff45903",
+    "52ede9dde9671ded9d3ce2ee",
+    "db66562b032f565e0a9c3687",
+    "5c354bba6b26ac23c62096a7",
+    "ad23abdbdea254f0e4ecde32"
+  ],
+  "customHandguardIds": [
+    "6a18f1e04e75b912c237aa27",
+    "6a18f1e04e75b912c237aa2c",
+    "c68b5bd980784d108b6e1fae",
+    "9ceef09b3f1c4faa8b410214"
+  ],
+  "revisionBNewIds": {
+    "ff62ae5eb214827af6380e4a": "d50097f8c272f4b85cc6c428",
+    "727231e3935e5e987ff45903": "f42b7a4a53bb849fe384765d",
+    "52ede9dde9671ded9d3ce2ee": "c8bcc1a2d50af34a50bb62ff",
+    "db66562b032f565e0a9c3687": "f38d5937249f29902167fedf",
+    "5c354bba6b26ac23c62096a7": "7719f7e0a50e442a03951479",
+    "ad23abdbdea254f0e4ecde32": "83001fb99f91f4e8f0977cec"
+  },
+  "revisionBStats": {
+    "d50097f8c272f4b85cc6c428": {
+      "Ergonomics": 18,
+      "Recoil": -7
+    },
+    "f42b7a4a53bb849fe384765d": {
+      "Ergonomics": 18,
+      "Recoil": -7
+    },
+    "c8bcc1a2d50af34a50bb62ff": {
+      "Ergonomics": 18,
+      "Recoil": -7
+    },
+    "f38d5937249f29902167fedf": {
+      "Ergonomics": 19,
+      "Recoil": -9
+    },
+    "7719f7e0a50e442a03951479": {
+      "Ergonomics": 19,
+      "Recoil": -9
+    },
+    "83001fb99f91f4e8f0977cec": {
+      "Ergonomics": 19,
+      "Recoil": -9
+    },
+    "6a18f1e04e75b912c237aa25": {
+      "Ergonomics": 0,
+      "Recoil": -8
+    },
+    "690411b8cfd2f75fd4ffb662": {
+      "Ergonomics": 2,
+      "Recoil": -7
+    }
+  },
+  "directGripIds": [
+    "5b7be4895acfc400170e2dd5",
+    "57cffb66245977632f391a99",
+    "57cffcd624597763133760c5",
+    "57cffcdd24597763f5110006",
+    "57cffce524597763b31685d8",
+    "651a8bf3a8520e48047bf708",
+    "651a8e529829226ceb67c319",
+    "665d5d9e338229cfd6078da1",
+    "665edce564fb556f940ab32a"
+  ],
+  "nativeRailIds": [
+    "5b7be47f5acfc400170e2dd2",
+    "6269220d70b6c02e665f2635",
+    "6269545d0e57f218e4548ca2",
+    "669a6a4a525be1d2d004b8eb"
+  ],
+  "revisionCTargets": {
+    "ff62ae5eb214827af6380e4a": "mod_mount_000",
+    "d50097f8c272f4b85cc6c428": "mod_mount_000",
+    "727231e3935e5e987ff45903": "mod_mount_000",
+    "f42b7a4a53bb849fe384765d": "mod_mount_000",
+    "52ede9dde9671ded9d3ce2ee": "mod_mount_000",
+    "c8bcc1a2d50af34a50bb62ff": "mod_mount_000",
+    "db66562b032f565e0a9c3687": "mod_foregrip",
+    "f38d5937249f29902167fedf": "mod_foregrip",
+    "5c354bba6b26ac23c62096a7": "mod_foregrip",
+    "7719f7e0a50e442a03951479": "mod_foregrip",
+    "ad23abdbdea254f0e4ecde32": "mod_foregrip",
+    "83001fb99f91f4e8f0977cec": "mod_foregrip",
+    "6a18f1e04e75b912c237aa27": "mod_foregrip",
+    "6a18f1e04e75b912c237aa2c": "mod_foregrip",
+    "c68b5bd980784d108b6e1fae": "mod_foregrip",
+    "9ceef09b3f1c4faa8b410214": "mod_foregrip"
+  },
+  "revisionCReferences": [
+    "c68b5bd980784d108b6e1fae",
+    "9ceef09b3f1c4faa8b410214"
+  ],
+  "revisionBBaselineItemHashes": {
+    "a1568593681c8f8b8ea61d2a": "ff33bddfd30bfd03e0a8453d527dc25d11f05b04407a1b0c0d32e0e2193e9420",
+    "69a3fcb7d52cb670bd1a9d80": "4702d0205e0ae789c525a9fa7204d080d5f0fed32b21660849bc2469efa565dc",
+    "ecb2420b6aef87a42c2407b6": "7c6fcbfa63ee15721ab1ba205e263862bf2acd1d4eb8189a53a2bd64148749d7",
+    "bc8c344e8db10854c135ad32": "7d46eac65715bbda23b544d019dbd06cdee56492462669edb90d448e03d5caf2",
+    "6dae3ad9a9830c64a232db73": "c49fcf038e084852eade17bc0f4f5864869fb384df7121b32209d69b9178a0b9",
+    "1bfe0554c7f480ed95016e8d": "f766070e119b070a9b8a848a8d36f2e3e9c8903147440b839242c36d2f9fa3a4",
+    "bb7adcd5a60801219d5b8f8d": "b17c5d17007f74ed16a3eb5c2a28ea63a616c481fb1df0180eea1a6cc8304d2a",
+    "daf70de9cf9cf900b3a4d2de": "9176cc069421691072071eb3a33146fd55dd6adc64dd99f41fb64e180c5c106c",
+    "8afbcab186d9ca43b539c927": "ae1139d186ac3c19f557222e0a16bd5a97086a7ab316ba3d21ffe15b917d9ef7",
+    "a0a326559def9021291f4885": "06eaac61d7d6b1ffcf92031873fb89ef00a1a6901d9b7e825adad93f11c18d9a",
+    "02448fdc92bfa64185d93054": "45276dcfccfd0172bd53d49869f6e991343fe11554faa1c1302aa8d02d9d126a",
+    "8851489678b78ad575a33564": "617f3f7fec265674a39e4ebd31e45fd688d2aedbd3f2d90b0cf4864967be006c",
+    "b0a3beb8efa526e440bcfeee": "b9c59b4b1fe5cdf25995e7cb3115b0f20bb0bc6284b6271d2811dbbd3d751aca",
+    "44636d326e4368099a6fc24c": "f6cc68ea0f53b77ea924c35241a6b7e9bdaae2e6d863baaf869e18c76daf0cdf",
+    "c6de977280d041e5844209c1": "5bbbea7c8dda97b2958eadb4e84be8ccc06ff28f3bba0d5b0b0b9f9aa937bd84",
+    "6a18f1e04e75b912c237aa25": "eb522d96f3379fddb629e0291103803aeaa4a91a878d5dd48426ab40216dbc63",
+    "6a18f1e04e75b912c237aa27": "b215d700ebe40c052026a1f616d40ca106299b2285b0e222991ae857db004790",
+    "6a18f1e04e75b912c237aa2c": "11ed56ef65c2979b0c512d48bcef62cf9ac5217f181c1e944b740a5f420c1fc8",
+    "6a18f1e04e75b912c237aa31": "d6a745ed269dbc3a1c5d8d6431e76276c33cf51a0905588f1dc8328c33c0152b",
+    "c68b5bd980784d108b6e1fae": "8dc3483a4e514bd4e7f425fc2b9aedb6bd9e31cdb0be78287dc72080e61c3e04",
+    "9ceef09b3f1c4faa8b410214": "166462824017627fd4a1e423216a4eb050bc863ce935edfb9c35c222d6405422",
+    "690411b8cfd2f75fd4ffb662": "89cbddbd002870255273537d1940edfadc326b3c6cbaca48b6ede8398282c70b",
+    "d50097f8c272f4b85cc6c428": "288e8cf67d68e82d42c627b8c48dc38b772436c5a0d2e0b7771930d3b453c481",
+    "f42b7a4a53bb849fe384765d": "b919ab083d4192980419bea586b6b6d1400f7ec3a0d2f5ea20a370d810e04ace",
+    "c8bcc1a2d50af34a50bb62ff": "6bb6c6f7b76058c25a912702f2b0dc4873a3da0f50bff53c0e850cdde475e062",
+    "f38d5937249f29902167fedf": "d1c0c7b2771d6329e5de3ae9a487203507dcfdf646132964bf1af23108519d6a",
+    "7719f7e0a50e442a03951479": "dab8a341126221ad6864883125fa636111d581b1ce14721a4f6ea11ccb86998c",
+    "83001fb99f91f4e8f0977cec": "c89461df7e81833e34d8fb4acc2f63f079161eef093903bb6f6bc8b161b71f46"
+  }
+}

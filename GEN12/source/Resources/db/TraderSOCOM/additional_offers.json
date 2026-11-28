@@ -1,7 +1,7 @@
 {
   "items": [
     {
-      "_comment": "SOCOM GENESIS-12",
+      "_comment": "TTI JW4 Dracarys GEN-12 12ga select-fire shotgun SOCOM",
       "_id": "a1568593681c8f8b8ea61d2a",
       "_tpl": "a1568593681c8f8b8ea61d2a",
       "parentId": "hideout",
@@ -14,7 +14,7 @@
       }
     },
     {
-      "_comment": "SOCOM Dracarys GEN-12 12ga 10-round magazine",
+      "_comment": "Dracarys GEN-12 12ga 12-round magazine SOCOM",
       "_id": "69a3fcb7d52cb670bd1a9d80",
       "_tpl": "69a3fcb7d52cb670bd1a9d80",
       "parentId": "hideout",
@@ -27,7 +27,7 @@
       }
     },
     {
-      "_comment": "SOCOM Dracarys GEN-12 12ga 15-round magazine",
+      "_comment": "Dracarys GEN-12 12ga 17-round magazine SOCOM",
       "_id": "ecb2420b6aef87a42c2407b6",
       "_tpl": "ecb2420b6aef87a42c2407b6",
       "parentId": "hideout",
@@ -40,7 +40,7 @@
       }
     },
     {
-      "_comment": "SOCOM TTI Dracarys GEN-12 12ga receiver (JW4 Grey)",
+      "_comment": "TTI Dracarys GEN-12 12ga receiver (JW4 Grey) SOCOM",
       "_id": "bc8c344e8db10854c135ad32",
       "_tpl": "bc8c344e8db10854c135ad32",
       "parentId": "hideout",
@@ -53,7 +53,7 @@
       }
     },
     {
-      "_comment": "SOCOM TTI Dracarys GEN-12 12ga receiver (Black)",
+      "_comment": "TTI Dracarys GEN-12 12ga receiver (Black) SOCOM",
       "_id": "6dae3ad9a9830c64a232db73",
       "_tpl": "6dae3ad9a9830c64a232db73",
       "parentId": "hideout",
@@ -66,7 +66,7 @@
       }
     },
     {
-      "_comment": "SOCOM TTI Dracarys GEN-12 12ga receiver (FDE)",
+      "_comment": "TTI Dracarys GEN-12 12ga receiver (FDE) SOCOM",
       "_id": "1bfe0554c7f480ed95016e8d",
       "_tpl": "1bfe0554c7f480ed95016e8d",
       "parentId": "hideout",
@@ -79,7 +79,7 @@
       }
     },
     {
-      "_comment": "SOCOM TTI Dracarys GEN-12 handguard (JW4 Grey)",
+      "_comment": "TTI Dracarys GEN-12 handguard (JW4 Grey) SOCOM",
       "_id": "bb7adcd5a60801219d5b8f8d",
       "_tpl": "bb7adcd5a60801219d5b8f8d",
       "parentId": "hideout",
@@ -92,7 +92,7 @@
       }
     },
     {
-      "_comment": "SOCOM TTI Dracarys GEN-12 handguard (Black)",
+      "_comment": "TTI Dracarys GEN-12 handguard (Black) SOCOM",
       "_id": "daf70de9cf9cf900b3a4d2de",
       "_tpl": "daf70de9cf9cf900b3a4d2de",
       "parentId": "hideout",
@@ -105,7 +105,7 @@
       }
     },
     {
-      "_comment": "SOCOM TTI Dracarys GEN-12 handguard (FDE)",
+      "_comment": "TTI Dracarys GEN-12 handguard (FDE) SOCOM",
       "_id": "8afbcab186d9ca43b539c927",
       "_tpl": "8afbcab186d9ca43b539c927",
       "parentId": "hideout",
@@ -118,7 +118,7 @@
       }
     },
     {
-      "_comment": "SOCOM Dracarys GEN-12 12ga 267mm barrel",
+      "_comment": "Dracarys GEN-12 12ga 267mm barrel SOCOM",
       "_id": "a0a326559def9021291f4885",
       "_tpl": "a0a326559def9021291f4885",
       "parentId": "hideout",
@@ -131,7 +131,7 @@
       }
     },
     {
-      "_comment": "SOCOM Dracarys GEN-12 12ga 457mm barrel",
+      "_comment": "Dracarys GEN-12 12ga 457mm barrel SOCOM",
       "_id": "02448fdc92bfa64185d93054",
       "_tpl": "02448fdc92bfa64185d93054",
       "parentId": "hideout",
@@ -144,7 +144,7 @@
       }
     },
     {
-      "_comment": "SOCOM TTI Dracarys 12ga compensator",
+      "_comment": "TTI Dracarys 12ga compensator SOCOM",
       "_id": "8851489678b78ad575a33564",
       "_tpl": "8851489678b78ad575a33564",
       "parentId": "hideout",
@@ -157,7 +157,7 @@
       }
     },
     {
-      "_comment": "SOCOM AR-15 BCM GUNFIGHTER Mod 0 stock",
+      "_comment": "AR-15 BCM GUNFIGHTER Mod 0 stock SOCOM",
       "_id": "b0a3beb8efa526e440bcfeee",
       "_tpl": "b0a3beb8efa526e440bcfeee",
       "parentId": "hideout",
@@ -170,7 +170,7 @@
       }
     },
     {
-      "_comment": "SOCOM AR-15 BCM GUNFIGHTER Mod 3 pistol grip",
+      "_comment": "AR-15 BCM GUNFIGHTER Mod 3 pistol grip SOCOM",
       "_id": "44636d326e4368099a6fc24c",
       "_tpl": "44636d326e4368099a6fc24c",
       "parentId": "hideout",
@@ -183,7 +183,7 @@
       }
     },
     {
-      "_comment": "SOCOM Hexagon 12K 12ga sound suppressor",
+      "_comment": "Hexagon 12K 12ga sound suppressor SOCOM",
       "_id": "c6de977280d041e5844209c1",
       "_tpl": "c6de977280d041e5844209c1",
       "parentId": "hideout",
@@ -196,7 +196,7 @@
       }
     },
     {
-      "_comment": "SOCOM GEN-12 12ga 7.25-inch PDW barrel",
+      "_comment": "Dracarys GEN-12 12ga 178mm barrel SOCOM",
       "_id": "6a18f1e04e75b912c237aa25",
       "_tpl": "6a18f1e04e75b912c237aa25",
       "parentId": "hideout",
@@ -209,7 +209,7 @@
       }
     },
     {
-      "_comment": "SOCOM GEN-12 SBS 7-inch M-LOK handguard (Black)",
+      "_comment": "TTI Dracarys GEN-12 6.5\" M-LOK handguard (Black) SOCOM",
       "_id": "6a18f1e04e75b912c237aa27",
       "_tpl": "6a18f1e04e75b912c237aa27",
       "parentId": "hideout",
@@ -222,9 +222,113 @@
       }
     },
     {
-      "_comment": "Genesis-12 Suppressor (SOCOM clone of SureFire SOCOM556-MONSTER)",
+      "_comment": "Dracarys GEN-12 12ga sound suppressor SOCOM",
       "_id": "6a18f1e04e75b912c237aa31",
       "_tpl": "6a18f1e04e75b912c237aa31",
+      "parentId": "hideout",
+      "slotId": "hideout",
+      "upd": {
+        "UnlimitedCount": true,
+        "StackObjectsCount": 100,
+        "BuyRestrictionMax": 10,
+        "BuyRestrictionCurrent": 0
+      }
+    },
+    {
+      "_comment": "TTI Dracarys GEN-12 6.5\" Chevron M-LOK handguard (Black) SOCOM",
+      "_id": "c68b5bd980784d108b6e1fae",
+      "_tpl": "c68b5bd980784d108b6e1fae",
+      "parentId": "hideout",
+      "slotId": "hideout",
+      "upd": {
+        "UnlimitedCount": true,
+        "StackObjectsCount": 100,
+        "BuyRestrictionMax": 10,
+        "BuyRestrictionCurrent": 0
+      }
+    },
+    {
+      "_comment": "Dracarys GEN-12 12ga 114mm barrel SOCOM",
+      "_id": "690411b8cfd2f75fd4ffb662",
+      "_tpl": "690411b8cfd2f75fd4ffb662",
+      "parentId": "hideout",
+      "slotId": "hideout",
+      "upd": {
+        "UnlimitedCount": true,
+        "StackObjectsCount": 100,
+        "BuyRestrictionMax": 10,
+        "BuyRestrictionCurrent": 0
+      }
+    },
+    {
+      "_comment": "TTI Dracarys GEN-12 4\" M-LOK handguard (JW4 Grey) SOCOM",
+      "_id": "d50097f8c272f4b85cc6c428",
+      "_tpl": "d50097f8c272f4b85cc6c428",
+      "parentId": "hideout",
+      "slotId": "hideout",
+      "upd": {
+        "UnlimitedCount": true,
+        "StackObjectsCount": 100,
+        "BuyRestrictionMax": 10,
+        "BuyRestrictionCurrent": 0
+      }
+    },
+    {
+      "_comment": "TTI Dracarys GEN-12 4\" M-LOK handguard (Black) SOCOM",
+      "_id": "f42b7a4a53bb849fe384765d",
+      "_tpl": "f42b7a4a53bb849fe384765d",
+      "parentId": "hideout",
+      "slotId": "hideout",
+      "upd": {
+        "UnlimitedCount": true,
+        "StackObjectsCount": 100,
+        "BuyRestrictionMax": 10,
+        "BuyRestrictionCurrent": 0
+      }
+    },
+    {
+      "_comment": "TTI Dracarys GEN-12 4\" M-LOK handguard (FDE) SOCOM",
+      "_id": "c8bcc1a2d50af34a50bb62ff",
+      "_tpl": "c8bcc1a2d50af34a50bb62ff",
+      "parentId": "hideout",
+      "slotId": "hideout",
+      "upd": {
+        "UnlimitedCount": true,
+        "StackObjectsCount": 100,
+        "BuyRestrictionMax": 10,
+        "BuyRestrictionCurrent": 0
+      }
+    },
+    {
+      "_comment": "TTI Dracarys GEN-12 6\" M-LOK handguard (JW4 Grey) SOCOM",
+      "_id": "f38d5937249f29902167fedf",
+      "_tpl": "f38d5937249f29902167fedf",
+      "parentId": "hideout",
+      "slotId": "hideout",
+      "upd": {
+        "UnlimitedCount": true,
+        "StackObjectsCount": 100,
+        "BuyRestrictionMax": 10,
+        "BuyRestrictionCurrent": 0
+      }
+    },
+    {
+      "_comment": "TTI Dracarys GEN-12 6\" M-LOK handguard (Black) SOCOM",
+      "_id": "7719f7e0a50e442a03951479",
+      "_tpl": "7719f7e0a50e442a03951479",
+      "parentId": "hideout",
+      "slotId": "hideout",
+      "upd": {
+        "UnlimitedCount": true,
+        "StackObjectsCount": 100,
+        "BuyRestrictionMax": 10,
+        "BuyRestrictionCurrent": 0
+      }
+    },
+    {
+      "_comment": "TTI Dracarys GEN-12 6\" M-LOK handguard (FDE) SOCOM",
+      "_id": "83001fb99f91f4e8f0977cec",
+      "_tpl": "83001fb99f91f4e8f0977cec",
       "parentId": "hideout",
       "slotId": "hideout",
       "upd": {
@@ -379,6 +483,70 @@
           "count": 112500
         }
       ]
+    ],
+    "c68b5bd980784d108b6e1fae": [
+      [
+        {
+          "_tpl": "5449016a4bdc2d6f028b456f",
+          "count": 18000
+        }
+      ]
+    ],
+    "690411b8cfd2f75fd4ffb662": [
+      [
+        {
+          "_tpl": "5449016a4bdc2d6f028b456f",
+          "count": 37500
+        }
+      ]
+    ],
+    "d50097f8c272f4b85cc6c428": [
+      [
+        {
+          "_tpl": "5449016a4bdc2d6f028b456f",
+          "count": 12750
+        }
+      ]
+    ],
+    "f42b7a4a53bb849fe384765d": [
+      [
+        {
+          "_tpl": "5449016a4bdc2d6f028b456f",
+          "count": 12750
+        }
+      ]
+    ],
+    "c8bcc1a2d50af34a50bb62ff": [
+      [
+        {
+          "_tpl": "5449016a4bdc2d6f028b456f",
+          "count": 12750
+        }
+      ]
+    ],
+    "f38d5937249f29902167fedf": [
+      [
+        {
+          "_tpl": "5449016a4bdc2d6f028b456f",
+          "count": 15000
+        }
+      ]
+    ],
+    "7719f7e0a50e442a03951479": [
+      [
+        {
+          "_tpl": "5449016a4bdc2d6f028b456f",
+          "count": 15000
+        }
+      ]
+    ],
+    "83001fb99f91f4e8f0977cec": [
+      [
+        {
+          "_tpl": "5449016a4bdc2d6f028b456f",
+          "count": 15000
+        }
+      ]
     ]
   },
   "loyal_level_items": {
@@ -399,6 +567,14 @@
     "c6de977280d041e5844209c1": 3,
     "6a18f1e04e75b912c237aa25": 3,
     "6a18f1e04e75b912c237aa27": 3,
-    "6a18f1e04e75b912c237aa31": 3
+    "6a18f1e04e75b912c237aa31": 3,
+    "c68b5bd980784d108b6e1fae": 3,
+    "690411b8cfd2f75fd4ffb662": 3,
+    "d50097f8c272f4b85cc6c428": 3,
+    "f42b7a4a53bb849fe384765d": 3,
+    "c8bcc1a2d50af34a50bb62ff": 3,
+    "f38d5937249f29902167fedf": 3,
+    "7719f7e0a50e442a03951479": 3,
+    "83001fb99f91f4e8f0977cec": 3
   }
 }

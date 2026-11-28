@@ -1,39 +1,59 @@
-# SOCOM x MSGA GEN-12 Expansion — v1.1.0
+# SOCOM x MSGA GEN-12 Expansion — v1.1.1
 
-A SOCOM-enhanced GEN-12 attachment and weapon expansion for **SPT 4.1.6** and **Make Shotguns Great Again**.
+An in-game customization expansion for **SPT 4.1.6** and **Make Shotguns Great Again 1.21.x**, part of the SOCOM Expansion Project.
 
-## Install
+## Installation
 
-1. Install the required server mods: **SOCOM Expansion Core 0.1.x**, **Make Shotguns Great Again 1.20.x**, and **WTT ServerCommonLib 3.0.x**. Use their SPT 4.1.6-compatible releases. **SOCOM Armory** and its trader must be present to use the SOCOM trader offers.
-2. Back up your existing `SPT_Runtime/user/mods/SocomMSGAGen12/` folder, if present. Remove older copies of the GEN-12 expansion; do not merge trial folders with the release.
-3. Extract this ZIP into your SPT installation folder **containing `SPT_Runtime`**. The resulting mod path should be `SPT_Runtime/user/mods/SocomMSGAGen12/`.
-4. Start the SPT server. Confirm it lists **SOCOM x MSGA GEN-12 Expansion, version 1.1.0**.
+1. Install SPT 4.1.6, [SOCOM Expansion Core](https://github.com/MoosenOP/SocomExpansionCore) 0.1.x, Make Shotguns Great Again 1.21.x, and WTT ServerCommonLib 3.0.6 or later in the 3.0.x series. SOCOM Armory and its trader are required for SOCOM trader offers.
+2. Back up profiles and the existing mod folder. Stop the server, remove the old `SPT_Runtime/user/mods/SocomMSGAGen12/` folder and extract the release ZIP into the directory containing `SPT_Runtime`. Do not merge older test packages.
+3. Start the server and restart all game clients. Confirm the expansion loads as version 1.1.1.
 
-Do not copy files from this package into the underlying MSGA mod. Keep dependency mods independently installed.
+Keep dependency mods separate; no upstream files need to be edited. The previous custom 7.25-inch barrel item ID is retained and now uses the MSGA 178mm game asset. Existing IDs were preserved; back up profiles before updating.
 
-## What's included
+## What's new in v1.1.1
 
-- SOCOM-enhanced GEN-12 receiver, barrel, magazine, and handguard options with purple inventory backgrounds.
-- **7.25-inch PDW barrel**, with its dedicated model and working inventory preview.
-- **7-inch SBS7 M-LOK handguards**, in standard and enhanced SOCOM variants; their front sight position can alternatively fit a compatible tactical light or laser.
-- **Genesis-12 Suppressor**, a GEN-12-compatible SOCOM attachment.
-- 18 component and weapon offers at **SOCOM loyalty level 3**.
+- Updated for MSGA 1.21.x and expanded compatibility across standard and SOCOM game items.
+- 28 custom item definitions and 26 SOCOM LL3 offers.
+- Six new SOCOM short handguard variants, plus standard and SOCOM SBS and Chevron 6.5-inch variants.
+- Updated virtual item balancing, magazine capacities, naming and purple SOCOM inventory backgrounds.
+- Shared live Chevron attachment filters, corrected 4-inch in-game attachment positioning, and retained existing rail compatibility.
+- Optional client-facing relaxation of selected GEN-12 pairing conflicts involving SOCOM items. The original server conflict data used by native bot generation remains intact.
 
-## Selected balance values
+## Compatibility option
 
-| Item | Recoil modifier | Ergonomics |
-| --- | ---: | ---: |
-| SOCOM TTI Dracarys KeyMod-style handguards (JW4 Grey, Black, FDE) | -14% | +14 |
-| SOCOM SBS7 M-LOK handguard | -9% | +19 |
-| Standard SBS7 M-LOK handguard | -1% | +4 |
-| Genesis-12 Suppressor | -22% | -7 |
+`config/Gen12PlayerCompatibility.json` enables the optional client-response feature by default. Set `enabled` to `false` to restore the original conflict behavior, then restart the server and all clients. Standard/standard and unrelated conflicts are not removed by this feature. This is a client-facing change, not a proven player-owner-only override.
 
-See `CHANGELOG.md` for the v1.1.0 changes.
+## Validation
 
-## Files
+Tested on SPT 4.1.6 with MSGA 1.21.0. The runtime audit and independent HTTP check confirmed 30 server conflict lists unchanged and 27 intended directed conflict entries absent from the actual client response. In-game weapon builder testing passed. Full saved-preset persistence, client-side AI isolation and Fika synchronization have not been separately confirmed.
 
-The `bundles/` folder contains the short barrel and SBS7 visual assets. `db/CustomItems/` stores item definitions; `db/TraderSOCOM/` stores trader listings. `bundles.json` registers the model bundles. The DLL handles item and trader registration. Do not change these paths without rebuilding the mod.
+See [GEN12/CHANGELOG.md](GEN12/CHANGELOG.md) for release history. The source repository includes regression fixtures and a server-only validation script.
 
-## Credits and compatibility
+## Credits
 
-This is an add-on for the independently maintained **SPT**, **Make Shotguns Great Again**, **SOCOM Expansion Core**, **WTT ServerCommonLib**, and **SOCOM Armory** projects. All dependency mods retain their own licenses and distribution terms. This package does not include the dependency mods themselves.
+This add-on depends on independently maintained SPT, Make Shotguns Great Again, SOCOM Expansion Core, WTT ServerCommonLib and SOCOM Armory projects. Dependency mods retain their own licenses and distribution terms and are not bundled here.
+
+[Download releases](https://github.com/MoosenOP/SocomMSGAGen12/releases) · [Build instructions](GEN12/BUILDING.md)
+
+## v1.1.1 screenshot gallery
+
+![In-game GEN-12 showcase 1](images/genesis12-v111-01.png)
+
+![In-game GEN-12 showcase 2](images/genesis12-v111-02.png)
+
+![In-game GEN-12 showcase 3](images/genesis12-v111-03.png)
+
+![In-game GEN-12 showcase 4](images/genesis12-v111-04.png)
+
+## VirusTotal verification
+
+Scanned November 28, 2026 (results supplied by the maintainer).
+
+- [Release ZIP: 0/66 detections](https://www.virustotal.com/gui/file/9049c93232f2eed76dfedc69fbebef91641fc8c7ff792c0c8505bf87fb39e7e9)
+- [Compiled DLL: 0/68 detections](https://www.virustotal.com/gui/file/c9c2df783b8a1a23b22a33f72768422584148d22334d23f81d6b7bfa2aa44f0f)
+
+Release ZIP SHA-256: `9049c93232f2eed76dfedc69fbebef91641fc8c7ff792c0c8505bf87fb39e7e9`
+
+DLL SHA-256: `c9c2df783b8a1a23b22a33f72768422584148d22334d23f81d6b7bfa2aa44f0f`
+
+No security vendors flagged either file at the time of the scans. Scan results do not guarantee safety.

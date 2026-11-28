@@ -1,7 +1,7 @@
 {
   "manifest": [
     {
-      "key": "gen12_pdw_barrel_725.bundle",
+      "key": "gen12_sbs7_black.bundle",
       "dependencyKeys": [
         "cubemaps",
         "shaders",
@@ -9,11 +9,11 @@
       ]
     },
     {
-      "key": "gen12_sbs7_black.bundle",
+      "key": "gen12_sbs7.bundle",
       "dependencyKeys": [
+        "assets/commonassets/physics/physicsmaterials.bundle",
         "cubemaps",
-        "shaders",
-        "commonassets/physics/physicsmaterials.bundle"
+        "shaders"
       ]
     }
   ]

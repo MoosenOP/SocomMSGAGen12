@@ -1,0 +1,14 @@
+{
+  "assembly": "SPTarkov.Server.Core.dll",
+  "sha256": "490409f7c67480a8bf647da67ada8b91361330c2a9324d9e9787cd1ebaf5bf27",
+  "declaringType": "SPTarkov.Server.Core.Callbacks.DataCallbacks",
+  "method": "GetTemplateItems",
+  "returnType": "System.Threading.Tasks.ValueTask<SPTarkov.Server.Core.Models.Spt.Servers.StreamedJsonBody>",
+  "parameters": [
+    "System.String",
+    "SPTarkov.Server.Core.Models.Eft.Common.EmptyRequestData",
+    "SPTarkov.Server.Core.Models.Common.MongoId"
+  ],
+  "signatureBlobHex": "20031511810901128fac0e1299b0119dd8",
+  "inspection": "ECMA-335 metadata and IL; not a runtime execution"
+}
