@@ -48,7 +48,7 @@ Copy-Item -LiteralPath (Join-Path $root 'source/Resources/db/CustomItems/gen12_s
 Copy-Item -LiteralPath (Join-Path $root 'source/Resources/db/TraderSOCOM/additional_offers.json') -Destination (Join-Path $mod 'db/TraderSOCOM/additional_offers.json')
 Copy-Item -LiteralPath (Join-Path $root 'README.md') -Destination (Join-Path $mod 'README.md')
 Copy-Item -LiteralPath (Join-Path $root 'CHANGELOG.md') -Destination (Join-Path $mod 'CHANGELOG.md')
-$archive = Join-Path $root 'SocomMSGAGen12_v1.1.1_RevisionD1_SPT416.zip'
+$archive = Join-Path $root 'SocomMSGAGen12_v1.1.2_MSGA122_RevisionD1_SPT416.zip'
 if (Test-Path $archive) { Remove-Item -LiteralPath $archive -Force }
 # Write forward-slash ZIP paths so Windows and Unix extractors agree on folder layout.
 Add-Type -AssemblyName System.IO.Compression
@@ -64,4 +64,4 @@ try {
     $zip.Dispose()
 }
 Write-Host "BUILT: $archive"
-Write-Host 'v1.1.1 Revision D1 compiled and packaged; verify the versioned build before publishing to GitHub/Forge.'
+Write-Host 'v1.1.2 Revision D1 compiled and packaged; verify the versioned build before publishing to GitHub/Forge.'

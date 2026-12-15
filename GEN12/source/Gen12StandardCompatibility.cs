@@ -24,7 +24,7 @@ public sealed class Gen12StandardCompatibility(TemplateTable templates, ISptLogg
             if (!templates.Items.TryGetValue(new MongoId(parent), out var item) || item?.Properties is null)
             {
                 missing++;
-                logger.Warning($"[GEN-12 1.1.1] Missing standard MSGA template {parent}; compatibility skipped.");
+                logger.Warning($"[GEN-12 1.1.2] Missing standard MSGA template {parent}; compatibility skipped.");
                 return;
             }
             bool found = false;
@@ -46,7 +46,7 @@ public sealed class Gen12StandardCompatibility(TemplateTable templates, ISptLogg
             if (!found)
             {
                 missing++;
-                logger.Warning($"[GEN-12 1.1.1] Missing {slotName} filter on {parent}.");
+                logger.Warning($"[GEN-12 1.1.2] Missing {slotName} filter on {parent}.");
             }
         }
         Extend("5db7c8f937454c211a9b6abf", "mod_pistol_grip", ["44636d326e4368099a6fc24c"]);
@@ -103,7 +103,7 @@ public sealed class Gen12StandardCompatibility(TemplateTable templates, ISptLogg
             }
             logger.Success($"[GEN-12 Revision C] Native rail {rail}: {gripOptions} foregrip filter entries (unchanged).");
         }
-        logger.Success($"[GEN-12 1.1.1 Revision C] Standard MSGA compatibility: {added} filter additions; {missing} missing templates/filters.");
+        logger.Success($"[GEN-12 1.1.2 Revision C] Standard MSGA compatibility: {added} filter additions; {missing} missing templates/filters.");
         return Task.CompletedTask;
     }
 }

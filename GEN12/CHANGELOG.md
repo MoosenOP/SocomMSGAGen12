@@ -1,5 +1,12 @@
 # Changelog
 
+## v1.1.2 - MSGA 1.22 compatibility update
+
+- Target MSGA 1.22.x on SPT 4.1.6; MSGA now requires Lots of Ammo ~2.0.1.
+- Preserve all item IDs, offers, assets and compatibility logic.
+- Update version metadata, diagnostic labels, build packaging and regression expectations.
+- Structural checks, automated response regression tests and compilation passed. In-game functionality confirmed by the maintainer on December 14, 2026.
+
 ## v1.1.1 — MSGA 1.21 compatibility and customization
 
 - Updated dependency compatibility to MSGA 1.21.x.

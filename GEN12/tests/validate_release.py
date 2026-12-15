@@ -26,8 +26,8 @@ assert 'gen12_pdw_barrel_725.bundle' not in json.dumps(d)
 cs=(root/'source/Gen12StandardCompatibility.cs').read_text(encoding='utf-8');assert cs.count('        Extend("')==e['expectedCalls']
 assert 'Extend("5db7c8f937454c211a9b6abf", "mod_magazine"' in cs
 assert 'Extend("576165642459773c7a400233"' not in cs
-assert '~1.21.0' in (root/'source/Mod.cs').read_text(encoding='utf-8')
-assert '~1.20.0' not in (root/'source/Mod.cs').read_text(encoding='utf-8')
+assert '~1.22.0' in (root/'source/Mod.cs').read_text(encoding='utf-8')
+assert '~1.21.0' not in (root/'source/Mod.cs').read_text(encoding='utf-8')
 for k,stats in e['revisionBStats'].items():
  assert all(d[k]['overrideProperties'][a]==v for a,v in stats.items())
 for i,(donor,k) in enumerate(e['revisionBNewIds'].items()):

@@ -1,12 +1,16 @@
-# SOCOM x MSGA GEN-12 Expansion — v1.1.1
+# SOCOM x MSGA GEN-12 Expansion - v1.1.2
 
-An in-game customization expansion for **SPT 4.1.6** and **Make Shotguns Great Again 1.21.x**, part of the SOCOM Expansion Project.
+An in-game customization expansion for **SPT 4.1.6** and **Make Shotguns Great Again 1.22.x**, part of the SOCOM Expansion Project.
+
+## v1.1.2 compatibility update
+
+Targets MSGA 1.22.x on SPT 4.1.6. Install [Lots of Ammo](https://github.com/viniHNS/Lots-of-Ammo) 2.0.x (minimum 2.0.1), now required by MSGA. Existing GEN-12 item definitions, assets and compatibility behavior are unchanged. The maintainer confirmed in-game functionality on December 14, 2026.
 
 ## Installation
 
-1. Install SPT 4.1.6, [SOCOM Expansion Core](https://github.com/MoosenOP/SocomExpansionCore) 0.1.x, Make Shotguns Great Again 1.21.x, and WTT ServerCommonLib 3.0.6 or later in the 3.0.x series. SOCOM Armory and its trader are required for SOCOM trader offers.
+1. Install SPT 4.1.6, [SOCOM Expansion Core](https://github.com/MoosenOP/SocomExpansionCore) 0.1.x, Make Shotguns Great Again 1.22.x, and WTT ServerCommonLib 3.0.6 or later in the 3.0.x series. SOCOM Armory and its trader are required for SOCOM trader offers.
 2. Back up profiles and the existing mod folder. Stop the server, remove the old `SPT_Runtime/user/mods/SocomMSGAGen12/` folder and extract the release ZIP into the directory containing `SPT_Runtime`. Do not merge older test packages.
-3. Start the server and restart all game clients. Confirm the expansion loads as version 1.1.1.
+3. Start the server and restart all game clients. Confirm the expansion loads as version 1.1.2.
 
 Keep dependency mods separate; no upstream files need to be edited. The previous custom 7.25-inch barrel item ID is retained and now uses the MSGA 178mm game asset. Existing IDs were preserved; back up profiles before updating.
 
@@ -25,7 +29,7 @@ Keep dependency mods separate; no upstream files need to be edited. The previous
 
 ## Validation
 
-Tested on SPT 4.1.6 with MSGA 1.21.0. The runtime audit and independent HTTP check confirmed 30 server conflict lists unchanged and 27 intended directed conflict entries absent from the actual client response. In-game weapon builder testing passed. Full saved-preset persistence, client-side AI isolation and Fika synchronization have not been separately confirmed.
+For v1.1.2, structural checks, compilation and automated response regression tests passed; in-game functionality was confirmed by the maintainer. The following detailed runtime audit results refer to v1.1.1 on SPT 4.1.6 with MSGA 1.21.0. The runtime audit and independent HTTP check confirmed 30 server conflict lists unchanged and 27 intended directed conflict entries absent from the actual client response. In-game weapon builder testing passed. Full saved-preset persistence, client-side AI isolation and Fika synchronization have not been separately confirmed.
 
 See [GEN12/CHANGELOG.md](GEN12/CHANGELOG.md) for release history. The source repository includes regression fixtures and a server-only validation script.
 
@@ -47,13 +51,4 @@ This add-on depends on independently maintained SPT, Make Shotguns Great Again, 
 
 ## VirusTotal verification
 
-Scanned November 28, 2026 (results supplied by the maintainer).
-
-- [Release ZIP: 0/66 detections](https://www.virustotal.com/gui/file/9049c93232f2eed76dfedc69fbebef91641fc8c7ff792c0c8505bf87fb39e7e9)
-- [Compiled DLL: 0/68 detections](https://www.virustotal.com/gui/file/c9c2df783b8a1a23b22a33f72768422584148d22334d23f81d6b7bfa2aa44f0f)
-
-Release ZIP SHA-256: `9049c93232f2eed76dfedc69fbebef91641fc8c7ff792c0c8505bf87fb39e7e9`
-
-DLL SHA-256: `c9c2df783b8a1a23b22a33f72768422584148d22334d23f81d6b7bfa2aa44f0f`
-
-No security vendors flagged either file at the time of the scans. Scan results do not guarantee safety.
+See the [GitHub release](https://github.com/MoosenOP/SocomMSGAGen12/releases) for scan reports and SHA-256 hashes for the exact published files. Earlier release reports do not apply to this version.
