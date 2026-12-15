@@ -8,7 +8,7 @@ Targets MSGA 1.22.x on SPT 4.1.6. Install [Lots of Ammo](https://github.com/vini
 
 ## Installation
 
-1. Install SPT 4.1.6, [SOCOM Expansion Core](https://github.com/MoosenOP/SocomExpansionCore) 0.1.x, Make Shotguns Great Again 1.22.x, and WTT ServerCommonLib 3.0.6 or later in the 3.0.x series. SOCOM Armory and its trader are required for SOCOM trader offers.
+1. Install SPT 4.1.6, [SOCOM Expansion Core](https://github.com/MoosenOP/SocomExpansionCore) 0.1.x, Make Shotguns Great Again 1.22.x, Lots of Ammo ~2.0.1, and WTT ServerCommonLib 3.0.6 or later in the 3.0.x series. SOCOM Armory and its trader are required for SOCOM trader offers.
 2. Back up profiles and the existing mod folder. Stop the server, remove the old `SPT_Runtime/user/mods/SocomMSGAGen12/` folder and extract the release ZIP into the directory containing `SPT_Runtime`. Do not merge older test packages.
 3. Start the server and restart all game clients. Confirm the expansion loads as version 1.1.2.
 
@@ -51,4 +51,11 @@ This add-on depends on independently maintained SPT, Make Shotguns Great Again, 
 
 ## VirusTotal verification
 
-See the [GitHub release](https://github.com/MoosenOP/SocomMSGAGen12/releases) for scan reports and SHA-256 hashes for the exact published files. Earlier release reports do not apply to this version.
+Scanned December 14, 2026 (Arizona local date). The release archive and compiled DLL both received zero detections in the maintainer's VirusTotal reports.
+
+| File | Detections | SHA-256 / report |
+| --- | --- | --- |
+| `SocomMSGAGen12_v1.1.2_SPT416.zip` | 0/66 | [`6e08d15c44a97f36fa8980e5b78e77091022102d5b6f65803a177f44d0155512`](https://www.virustotal.com/gui/file/6e08d15c44a97f36fa8980e5b78e77091022102d5b6f65803a177f44d0155512) |
+| `SocomMSGAGen12.dll` | 0/69 | [`db10dbc696dc4663830f634ce2b3117a4b702299386c4ce8a6f3d2d1a0ae3519`](https://www.virustotal.com/gui/file/db10dbc696dc4663830f634ce2b3117a4b702299386c4ce8a6f3d2d1a0ae3519) |
+
+These results apply only to the exact scanned files, not rebuilt archives or other versions. Zero detections do not guarantee safety.
